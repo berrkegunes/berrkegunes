@@ -78,6 +78,13 @@ I build end-to-end software across **web, desktop, mobile, and games** — from 
 | [**prism-jam**](https://github.com/berrkegunes/prism-jam) | Polished mobile puzzle game with custom `CustomPainter` rendering, procedural level generator + solver, daily leagues & streaks. | `Flutter` · `Dart` · `AdMob` · `IAP` |
 | [**flow-master-unity**](https://github.com/berrkegunes/flow-master-unity) | Cyberpunk 3D flow & routing puzzle game with deterministic simulation engine and ScriptableObject level architecture. | `Unity (URP)` · `C#` |
 | [**gazete-bulmaca**](https://github.com/berrkegunes/gazete-bulmaca) | *(Prototype)* Nostalgic Turkish newspaper crossword web game with focus-zoom & custom keyboard. | `React` · `TypeScript` · `Vite` |
+| [**cloudbox-isle**](https://github.com/berrkegunes/cloudbox-isle) | *(Prototype)* Isometric merge & island-building web game built from scratch with HTML5 Canvas & TypeScript. | `TypeScript` · `HTML5 Canvas` · `Vite` |
+
+#### 🌐 Showcase Websites
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**darica-atilgan-oto-yikama**](https://github.com/berrkegunes/darica-atilgan-oto-yikama) | Mobile-first, SEO-friendly commercial landing page with near-zero JS. | `Astro 5` · `Tailwind CSS v4` · `TypeScript` |
+| [**kanatci-oktem-web**](https://github.com/berrkegunes/kanatci-oktem-web) | Single-page responsive restaurant showcase site with video backgrounds. | `Flutter Web` · `Dart` |
 
 ---
 
